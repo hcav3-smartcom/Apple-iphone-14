@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js"></script>
+
+    <title>iPhone Appe (Brasil)</title>
+</head>
+
+<body>
+    <div class="caixa-roxa">
+        <img src="./img/logo.png" class="logo" alt="logo">
+        <ul>
+            <li>Mac</li>
+            <li>iPhone</li>
+            <li>iPad</li>
+            <li>Watch</li>
+            <li>AirPods</li>
+            <li>Acessórios</li>
+            <li>Suporte</li>
+        </ul>
+    </div>
+
+    <div class="caixa-azul">
+        <div>
+            <h1 class="titulo-iphone">iPhone 14</h1>
+
+            <h2 class="titulo-secundario"> Tão poderoso. Tão inteligente. Tão ao seu alcance. </h2>
+
+            <p class="paragrafo"> Em dois tamanhos perfeitos. Agora com um toque de amarelo. </p>
+
+            <h3 class="preco"> A partir de R$ 358,33/mês ou R$ 4.299,99. </h3>
+
+            <button class="botao">Comprar</button>
+
+            <p class="escolha-cor"> Escolha sua cor:</p>
+
+            <div>
+                <button onclick="trocaCor('#81a5c4'); trocaImagem('./img/iphone-azul.png')" class="azul troca-cor" alt="iPhone-azul"></button>
+                <button onclick="trocaCor('#f7da47'); trocaImagem('./img/iphone-amarelo.png')" class="amarelo troca-cor" alt="iPhone-amarelo"></button>
+                <button onclick="trocaCor('#c1c1c1'); trocaImagem('./img/iphone-branco.png')" class="branco troca-cor" alt="iPhone-branco"></button>
+                <button onclick="trocaCor('#272d33'); trocaImagem('./img/iphone-preto.png')" class="preto troca-cor" alt="iPhone-preto"></button>
+                <button onclick="trocaCor('#b50012'); trocaImagem('./img/iphone-vermelho.png')" class="vermelho troca-cor" alt="iPhone-vermelho"></button>
+                <button onclick="trocaCor('#ede7f1'); trocaImagem('./img/iphone-roxo.png')" class="roxo troca-cor" alt="iPhone-roxo"></button>
+                
+            </div>
+        </div>
+        
+        <div class="circulo"></div>
+
+        <img class="iphone" src="./img/iphone-azul.png" alt="iphone-azul">
+    </div>
+</body>
+
+</html>
